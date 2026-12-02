@@ -2,11 +2,11 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&width=520&lines=Fresher+AI+Engineer;LLM+apps+%C2%B7+RAG+%C2%B7+FastAPI;Software+for+pharma+manufacturing" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00B4D8&center=true&width=520&lines=Fresher+AI+Engineer;LLM+apps+%C2%B7+Python+%C2%B7+.NET;Building+useful+software" alt="Typing SVG" />
   </a>
 </p>
 
-I build software for a pharmaceutical manufacturer and I'm moving toward applied AI: making documents such as drug labels and SOPs readable by AI, so people can ask questions in Vietnamese and get answers that match the source and cite it.
+I'm a software developer moving toward applied AI: building LLM-powered features that answer questions from real data and documents, with answers people can check.
 
 - 🏭 **Now:** Software Implementation Specialist at OPC Pharmaceutical JSC (since 06/2026)
 - 🤖 **Focus:** LLM applications — RAG over documents, Text-to-SQL, guardrails, testing AI answers
@@ -21,6 +21,7 @@ I build software for a pharmaceutical manufacturer and I'm moving toward applied
 
 **AI:** OpenAI, Gemini and Claude APIs · prompt design with structured JSON output · Text-to-SQL
 **Data:** SQL Server, MySQL, SAP OData
+**Cloud & CI/CD:** AWS SQS, GitHub Actions, GitLab CI/CD
 
 ## 💼 Experience
 
