@@ -22,14 +22,22 @@ I build software for a pharmaceutical manufacturer and I'm moving toward applied
 **AI:** OpenAI, Gemini and Claude APIs · sentence-transformers · Qdrant · BM25 · prompt design with structured JSON output
 **Data:** SQL Server, MySQL, SAP OData
 
+## 💼 Experience
+
+**Software Implementation Specialist — OPC Pharmaceutical JSC** *(06/2026 – present)*
+
+- **AI Chatbox:** backend for a business-data chatbot. The LLM writes SQL from a filtered schema, the backend validates and runs it, and the LLM explains the result. Guards against sensitive and out-of-scope questions; data limited by role and branch; 50 business test questions.
+- **Electronic batch records (GMP):** main developer of a system replacing paper batch records — production and packaging records, SAP integration, sign-to-lock with reasoned edits and audit history.
+- **Internal reports and tools:** receivables and tax reports from SAP data, equipment maintenance management, and a screen-capture tool with a Claude assistant.
+
+**.NET Developer Intern — FPT Software** *(01/2025 – 04/2025)*
+
 ## 🚀 Projects
 
 | Project | What it does | Stack |
 |---|---|---|
 | [**hoi-dap-thuoc-rag**](https://github.com/xVanAnDayNe/hoi-dap-thuoc-rag) | Ask about a drug in Vietnamese, get an answer from drug labels with numbered sources. Hybrid search (BM25 + vectors), drug-name filtering, and a 33-question evaluation set (hit@1 0.33 → 0.85 after error analysis). | Python, FastAPI, sentence-transformers, Qdrant, Gemini |
 | [**OratorAI**](https://github.com/TechCompanyOratorAI) | AI feedback on student presentations (team of 5). I built the Python report worker — scores each speech segment against the slides, then grades the talk with the instructor's rubric using Gemini/Qwen with fallbacks — and the Node.js rubric APIs. | Python, Node.js, AWS SQS, MySQL |
-| **AI Chatbox** *(at OPC, private)* | Business-data chatbot: the LLM writes SQL from a filtered schema, the backend validates and runs it, and the LLM explains the result. Guards against sensitive and out-of-scope questions; data limited by role and branch; 50 business test questions. | Python, FastAPI, OpenAI API, SQL Server |
-| **Electronic batch records** *(at OPC, private)* | Replaces paper batch records in a GMP factory: production and packaging records, SAP integration, sign-to-lock with reasoned edits and audit history. | ASP.NET Core 8, React, SQL Server |
 | [**Intern Management**](https://github.com/xVanAnDayNe/Intern-Management-Backend) | Internship management with role-based JWT, interview scheduling via Google Calendar and Zoom, real-time chat with SignalR. ([frontend](https://github.com/xVanAnDayNe/Intern-Management-Frontend)) | ASP.NET Core, React, TypeScript |
 
 ## 📊 GitHub stats
