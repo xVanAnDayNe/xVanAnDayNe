@@ -19,7 +19,7 @@ I build software for a pharmaceutical manufacturer and I'm moving toward applied
   <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,ts,react,nextjs,nodejs,mysql,git,gitlab,githubactions,aws" />
 </p>
 
-**AI:** OpenAI, Gemini and Claude APIs · sentence-transformers · Qdrant · BM25 · prompt design with structured JSON output
+**AI:** OpenAI, Gemini and Claude APIs · prompt design with structured JSON output · Text-to-SQL
 **Data:** SQL Server, MySQL, SAP OData
 
 ## 💼 Experience
@@ -36,16 +36,8 @@ I build software for a pharmaceutical manufacturer and I'm moving toward applied
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**hoi-dap-thuoc-rag**](https://github.com/xVanAnDayNe/hoi-dap-thuoc-rag) | Ask about a drug in Vietnamese, get an answer from drug labels with numbered sources. Hybrid search (BM25 + vectors), drug-name filtering, and a 33-question evaluation set (hit@1 0.33 → 0.85 after error analysis). | Python, FastAPI, sentence-transformers, Qdrant, Gemini |
 | [**OratorAI**](https://github.com/TechCompanyOratorAI) | AI feedback on student presentations (team of 5). I built the Python report worker — scores each speech segment against the slides, then grades the talk with the instructor's rubric using Gemini/Qwen with fallbacks — and the Node.js rubric APIs. | Python, Node.js, AWS SQS, MySQL |
 | [**Intern Management**](https://github.com/xVanAnDayNe/Intern-Management-Backend) | Internship management with role-based JWT, interview scheduling via Google Calendar and Zoom, real-time chat with SignalR. ([frontend](https://github.com/xVanAnDayNe/Intern-Management-Frontend)) | ASP.NET Core, React, TypeScript |
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xVanAnDayNe&show_icons=true&theme=radical" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xVanAnDayNe&layout=compact&theme=radical" alt="Top languages" height="165" />
-</p>
 
 ## 📫 Contact
 
